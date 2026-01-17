@@ -1,0 +1,42 @@
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 4%;
+}
+
+.navbar-header{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.navbar .logo{
+    display: none;
+}
+
+.navbar-title{
+    font-size: 24px;
+    font-weight: 700;
+    color: #ff6b6b;
+    margin: 0;
+    letter-spacing: 0.5px;
+}
+
+.navbar .profile{
+    width: 40px;
+}
+
+.profile-avatar{
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #ff6b6b, #ff8787);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 600;
+    font-size: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}

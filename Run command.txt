@@ -1,0 +1,17 @@
+Mern-Food-Delivery-App
+
+⚡ Quick Start (All 3 Services)
+Open 3 PowerShell windows and run:
+
+# Terminal 1 - Backend
+cd backend; npm start
+
+# Terminal 2 - Frontend
+cd frontend; npm run dev
+
+# Terminal 3 - Admin
+cd admin; npm run dev
+
+👤 Customer App: http://localhost:5175
+🔧 Admin Panel: http://localhost:5176
+⚙️ Backend API: http://localhost:4000
